@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090A0D"/>
+      <stop offset="100%" stop-color="#0C1714"/>
+    </linearGradient>
+    <pattern id="gridg" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1C2029" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bgg)"/>
+  <rect width="1200" height="300" fill="url(#gridg)" opacity="0.6"/>
+  <rect x="0" y="0" width="1200" height="3" fill="#10B981"/>
+  <g transform="translate(64, 84)">
+    <text x="0" y="0" font-family="'JetBrains Mono', monospace" font-size="13" letter-spacing="2" fill="#34D399">DEVANGSHU MITRA  //  SYSTEMS ARCHITECT &amp; AI PRODUCT LEADER</text>
+    <text x="0" y="64" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="52" font-weight="600" letter-spacing="-1.4" fill="#F2F0EB">Trust Before the Model.</text>
+    <text x="0" y="114" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="21" fill="#A3A8B4">Deterministic agentic verification  ·  Multimodal protocol specs  ·  Local-first MCP tools</text>
+    <text x="0" y="160" font-family="'JetBrains Mono', monospace" font-size="14" fill="#D6C7B2">devangshumitra.com   ·   BMCP  ·  Verified Agentic Delivery  ·  Wave Map  ·  DOE</text>
+  </g>
+</svg>
